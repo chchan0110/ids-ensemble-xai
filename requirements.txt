@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+joblib
+xgboost
+lightgbm
+catboost
+shap
+matplotlib
+seaborn
+python-dotenv
+google-generativeai

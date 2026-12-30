@@ -3,6 +3,8 @@
 **IDS 연구 01**　|　[02 · ADWIN 기반 Concept Drift 대응 →](https://github.com/chchan0110/ids-adwin-retraining)
 
 > 최형찬, 곽찬희. 「시계열 기반 앙상블 침입탐지 시스템」. *한국컴퓨터정보학회 하계학술대회 논문집* 제33권 제2호, pp. 775–777, 2025.
+>
+> 📄 [논문 원문 (PDF)](https://drive.google.com/file/d/1HkrBHudu_k8HK33Ir1hyD2jvG9OiT1pI/view?usp=sharing)
 
 KISTI 보안관제센터의 실제 IDS 보안 이벤트 25,435,949건을 이용해 부스팅 기반 앙상블 침입탐지 모델을 구축하고, SHAP으로 탐지 근거를 정량화했다. 또한 SHAP 설명을 LLM에 입력해 오탐을 선별하는 2차 검증 가능성을 예비 실험으로 확인했다.
 
